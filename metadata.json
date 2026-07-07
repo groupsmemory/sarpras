@@ -1,0 +1,6 @@
+{
+  "name": "School Archive & Sarpras Management",
+  "description": "Multi-Tenant School Archive & Sarpras Management System for SMPK Pamekasan, featuring quiet luxury executive dashboard components and digital archive controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
